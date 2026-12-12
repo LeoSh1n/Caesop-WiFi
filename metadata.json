@@ -1,0 +1,6 @@
+{
+  "name": "홈 와이파이 출입 신호기",
+  "description": "집 와이파이 연결 상태를 감지해 Google Apps Script 웹 앱으로 출입 신호를 전송하는 모바일 친화적 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
